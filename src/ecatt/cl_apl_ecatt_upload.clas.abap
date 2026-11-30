@@ -11,7 +11,8 @@ CLASS cl_apl_ecatt_upload DEFINITION PUBLIC CREATE PUBLIC ABSTRACT.
       END OF ty_object.
     METHODS:
       upload ABSTRACT
-        CHANGING ch_object TYPE ty_object.
+        CHANGING ch_object TYPE ty_object
+        RAISING cx_ecatt_apl.
   PROTECTED SECTION.
     DATA: template_over_all TYPE REF TO if_ixml_document,
           exception_to_raise TYPE REF TO cx_root,
