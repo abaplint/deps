@@ -1,4 +1,4 @@
-CLASS cx_amc_error DEFINITION PUBLIC INHERITING FROM cx_root.
+CLASS cx_amc_error DEFINITION PUBLIC INHERITING FROM cx_static_check.
 
 ENDCLASS.
 
