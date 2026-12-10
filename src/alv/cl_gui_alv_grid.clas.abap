@@ -1,4 +1,4 @@
-CLASS cl_gui_alv_grid DEFINITION PUBLIC.
+CLASS cl_gui_alv_grid DEFINITION PUBLIC INHERITING FROM cl_gui_control.
 
   PUBLIC SECTION.
     TYPES: BEGIN OF ty_row,
@@ -244,7 +244,7 @@ CLASS cl_gui_alv_grid DEFINITION PUBLIC.
     TYPES ty_row_no_tt TYPE STANDARD TABLE OF ty_row_no WITH DEFAULT KEY.
     METHODS get_selected_rows
       EXPORTING
-        et_index_rows TYPE any
+        et_index_rows TYPE lvc_t_row
         et_row_no     TYPE ty_row_no_tt.
 
     METHODS set_user_command
@@ -411,6 +411,11 @@ CLASS cl_gui_alv_grid DEFINITION PUBLIC.
         it_col_table             TYPE any
         is_keep_other_selections TYPE any OPTIONAL.
 
+    METHODS set_variant
+      IMPORTING
+        VALUE(is_variant) TYPE disvariant
+        VALUE(i_save)     TYPE char1 OPTIONAL.
+
     METHODS get_variant
       EXPORTING
         es_variant TYPE disvariant
@@ -486,6 +491,10 @@ CLASS cl_gui_alv_grid IMPLEMENTATION.
     RETURN.
   ENDMETHOD.
 
+  METHOD set_variant.
+    RETURN.
+  ENDMETHOD.
+
   METHOD set_selected_columns.
     RETURN.
   ENDMETHOD.
@@ -531,7 +540,7 @@ CLASS cl_gui_alv_grid IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD constructor.
-    RETURN.
+    super->constructor( ).
   ENDMETHOD.
 
   METHOD set_current_cell_via_id.
