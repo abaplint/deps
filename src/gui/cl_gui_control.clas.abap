@@ -1,0 +1,8 @@
+CLASS cl_gui_control DEFINITION PUBLIC INHERITING FROM cl_gui_object.
+  PUBLIC SECTION.
+    DATA parent TYPE REF TO cl_gui_container READ-ONLY.
+ENDCLASS.
+
+CLASS cl_gui_control IMPLEMENTATION.
+
+ENDCLASS.
