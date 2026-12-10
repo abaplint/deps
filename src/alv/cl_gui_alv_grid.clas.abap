@@ -278,9 +278,6 @@ CLASS cl_gui_alv_grid DEFINITION PUBLIC INHERITING FROM cl_gui_control.
       hide_functions
         IMPORTING
           functions TYPE any,
-      set_focus
-        IMPORTING
-          control TYPE any,
       set_drop_down_table
         IMPORTING
           it_drop_down       TYPE any OPTIONAL
@@ -608,10 +605,6 @@ CLASS cl_gui_alv_grid IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD set_drop_down_table.
-    RETURN.
-  ENDMETHOD.
-
-  METHOD set_focus.
     RETURN.
   ENDMETHOD.
 
