@@ -1,5 +1,12 @@
 CLASS cx_t100_msg DEFINITION PUBLIC INHERITING FROM cx_static_check.
   PUBLIC SECTION.
+    DATA t100_msgid TYPE sy-msgid.
+    DATA t100_msgno TYPE sy-msgno.
+    DATA t100_msgv1 TYPE string.
+    DATA t100_msgv2 TYPE string.
+    DATA t100_msgv3 TYPE string.
+    DATA t100_msgv4 TYPE string.
+
     METHODS constructor
       IMPORTING
         textid     LIKE textid OPTIONAL
