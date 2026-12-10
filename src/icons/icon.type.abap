@@ -259,6 +259,7 @@ CONSTANTS icon_message_critical TYPE c LENGTH 4 VALUE ''.
 CONSTANTS icon_message_critical_small TYPE c LENGTH 4 VALUE ''.
 CONSTANTS icon_message_error TYPE c LENGTH 4 VALUE ''.
 CONSTANTS icon_message_error_small TYPE c LENGTH 4 VALUE ''.
+CONSTANTS icon_message_faulty TYPE c LENGTH 4 VALUE ''.
 CONSTANTS icon_message_information TYPE c LENGTH 4 VALUE ''.
 CONSTANTS icon_message_information_small TYPE c LENGTH 4 VALUE ''.
 CONSTANTS icon_message_question TYPE c LENGTH 4 VALUE ''.
