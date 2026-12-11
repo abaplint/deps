@@ -34,7 +34,10 @@ INTERFACE /iwbep/if_mgw_appl_srv_runtime PUBLIC.
       is_media_resource       TYPE string
       it_key_tab              TYPE string
       it_navigation_path      TYPE string
-      io_tech_request_context TYPE string.
+      io_tech_request_context TYPE string
+    RAISING
+      /iwbep/cx_mgw_busi_exception
+      /iwbep/cx_mgw_tech_exception.
 
   METHODS create_deep_entity
     IMPORTING
@@ -47,7 +50,10 @@ INTERFACE /iwbep/if_mgw_appl_srv_runtime PUBLIC.
       io_expand               TYPE string
       io_tech_request_context TYPE string
     EXPORTING
-      er_deep_entity          TYPE string.
+      er_deep_entity          TYPE string
+    RAISING
+      /iwbep/cx_mgw_busi_exception
+      /iwbep/cx_mgw_tech_exception.
 
   METHODS get_entityset
     IMPORTING
@@ -64,7 +70,10 @@ INTERFACE /iwbep/if_mgw_appl_srv_runtime PUBLIC.
       io_tech_request_context  TYPE REF TO /iwbep/if_mgw_req_entityset OPTIONAL
     EXPORTING
       er_entityset             TYPE REF TO data
-      es_response_context      TYPE ty_s_mgw_response_context.
+      es_response_context      TYPE ty_s_mgw_response_context
+    RAISING
+      /iwbep/cx_mgw_busi_exception
+      /iwbep/cx_mgw_tech_exception.
 
   METHODS get_expanded_entity
     IMPORTING
