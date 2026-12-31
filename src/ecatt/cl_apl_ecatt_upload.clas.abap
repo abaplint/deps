@@ -10,7 +10,7 @@ CLASS cl_apl_ecatt_upload DEFINITION PUBLIC CREATE PUBLIC ABSTRACT.
         filename   TYPE string,
       END OF ty_object.
     METHODS:
-      upload ABSTRACT
+      upload
         CHANGING ch_object TYPE ty_object
         RAISING cx_ecatt_apl.
   PROTECTED SECTION.
@@ -35,6 +35,11 @@ CLASS cl_apl_ecatt_upload DEFINITION PUBLIC CREATE PUBLIC ABSTRACT.
 ENDCLASS.
 
 CLASS cl_apl_ecatt_upload IMPLEMENTATION.
+
+  METHOD upload.
+    RETURN.
+  ENDMETHOD.
+
   METHOD raise_upload_exception.
     RETURN.
   ENDMETHOD.

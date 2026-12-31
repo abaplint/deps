@@ -10,7 +10,7 @@ CLASS cl_ci_result_root DEFINITION PUBLIC CREATE PUBLIC ABSTRACT.
 
     DATA pseudo_remote_enabled TYPE abap_bool.
 
-    METHODS set_info ABSTRACT
+    METHODS set_info
       IMPORTING
         p_info          TYPE string
       RETURNING
@@ -25,6 +25,11 @@ CLASS cl_ci_result_root DEFINITION PUBLIC CREATE PUBLIC ABSTRACT.
 ENDCLASS.
 
 CLASS cl_ci_result_root IMPLEMENTATION.
+
+  METHOD set_info.
+    RETURN.
+  ENDMETHOD.
+
   METHOD get_text.
     RETURN.
   ENDMETHOD.
