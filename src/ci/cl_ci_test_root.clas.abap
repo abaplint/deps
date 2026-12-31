@@ -50,7 +50,6 @@ CLASS cl_ci_test_root DEFINITION PUBLIC CREATE PUBLIC ABSTRACT.
 
     METHODS
       get_message_text
-        ABSTRACT
         IMPORTING
           p_test TYPE string
           p_code TYPE string
@@ -59,31 +58,25 @@ CLASS cl_ci_test_root DEFINITION PUBLIC CREATE PUBLIC ABSTRACT.
 
     METHODS
       get_attributes
-        ABSTRACT
         RETURNING
           VALUE(p_attributes) TYPE string.
 
     METHODS
       put_attributes
-        ABSTRACT
         IMPORTING
           p_attributes TYPE string.
 
     METHODS
-      run
-        ABSTRACT.
+      run.
 
     METHODS
-      run_end
-        ABSTRACT.
+      run_end.
 
     METHODS
-      run_begin
-        ABSTRACT.
+      run_begin.
 
     METHODS
       get_result_node
-        ABSTRACT
         IMPORTING
           p_kind          TYPE c
         RETURNING
@@ -110,7 +103,6 @@ CLASS cl_ci_test_root DEFINITION PUBLIC CREATE PUBLIC ABSTRACT.
 
     METHODS
       inform
-        ABSTRACT
         IMPORTING
           p_test         TYPE string
           p_code         TYPE string
@@ -144,7 +136,6 @@ CLASS cl_ci_test_root DEFINITION PUBLIC CREATE PUBLIC ABSTRACT.
 
     METHODS
       consolidate_for_display
-        ABSTRACT
         IMPORTING
           p_sort_by_user    TYPE string
           p_sort_by_package TYPE string
@@ -160,6 +151,42 @@ CLASS cl_ci_test_root DEFINITION PUBLIC CREATE PUBLIC ABSTRACT.
 ENDCLASS.
 
 CLASS cl_ci_test_root IMPLEMENTATION.
+
+  METHOD get_message_text.
+    RETURN.
+  ENDMETHOD.
+
+  METHOD get_attributes.
+    RETURN.
+  ENDMETHOD.
+
+  METHOD put_attributes.
+    RETURN.
+  ENDMETHOD.
+
+  METHOD run.
+    RETURN.
+  ENDMETHOD.
+
+  METHOD run_end.
+    RETURN.
+  ENDMETHOD.
+
+  METHOD run_begin.
+    RETURN.
+  ENDMETHOD.
+
+  METHOD get_result_node.
+    RETURN.
+  ENDMETHOD.
+
+  METHOD inform.
+    RETURN.
+  ENDMETHOD.
+
+  METHOD consolidate_for_display.
+    RETURN.
+  ENDMETHOD.
 
   METHOD add_obj_type.
     RETURN.
